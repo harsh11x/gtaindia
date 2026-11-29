@@ -1,0 +1,31 @@
+# Unreal Engine generated / transient
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+*.xcodeproj/
+*.xcworkspace/
+.vscode/
+.idea/
+*.VC.db
+*.opensdf
+*.sdf
+*.sln
+*.suo
+*.workspace
+*.DS_Store
+
+# Local environment / machine paths
+.env
+.env.local
+
+# OS / editor junk
+.DS_Store
+*~
+*.swp
+Thumbs.db
+
+# Keep content folders tracked (binary assets are tracked via Git LFS patterns in .gitattributes)
+!Content/**/*.uasset
+!Content/**/*.umap
